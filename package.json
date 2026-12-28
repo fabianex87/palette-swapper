@@ -1,0 +1,36 @@
+{
+  "name": "palette-swapper",
+  "version": "1.0.0",
+  "description": "Zero-dependency generic TypeScript devtool to swap color palette roles live via pointer drag-and-drop (desktop & mobile) or 2-click swap.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc && node scripts/copy-css.mjs",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "typescript",
+    "palette",
+    "color-swapper",
+    "devtools",
+    "design-system",
+    "drag-and-drop"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
