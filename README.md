@@ -9,7 +9,7 @@ Works with any palette shape (`3`, `4`, `5`, `6+` colors) and any stack (**Vanil
 ## Install directly from GitHub
 
 ```bash
-npm install -D github:YOUR_USERNAME/palette-swapper
+npm install -D github:fabianex87/palette-swapper
 ```
 
 Or locally from a sibling folder during development:
